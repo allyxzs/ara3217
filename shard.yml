@@ -1,0 +1,10 @@
+name: ara3217
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Weaving Stock Keeper — tracks wool yarn stock cover, reorder point and order size for a weaving workshop (ARA 3217, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3217:
+    main: src/main.cr
