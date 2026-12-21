@@ -1,0 +1,33 @@
+{
+ "n": 3217,
+ "name": "Weaving Stock Keeper",
+ "function": "tracks wool yarn stock cover, reorder point and order size for a weaving workshop",
+ "palette": "#a78bfa",
+ "layout": "pilltop",
+ "port": 32170,
+ "defaults": [
+  40.0,
+  6.0,
+  2.0,
+  1.0
+ ],
+ "result": [
+  6.67,
+  18.0,
+  2.0,
+  324.0
+ ],
+ "inputs": [
+  "Current stock (skeins)",
+  "Use per week",
+  "Supplier lead time (weeks)",
+  "Safety cover (weeks)"
+ ],
+ "outputs": [
+  "Weeks of cover",
+  "Reorder point",
+  "Suggested order (skeins)",
+  "Stock value at risk"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"18\" width=\"76\" height=\"84\" rx=\"6\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"7\"/><path d=\"M40 18 V102 M60 18 V102 M80 18 V102 M22 45 H98 M22 72 H98\" stroke=\"#a78bfa\" stroke-width=\"4\"/></svg>"
+}
